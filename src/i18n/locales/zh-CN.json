@@ -1,0 +1,200 @@
+{
+  "common": {
+    "title": "可视化故事写作",
+    "loading": "加载中...",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "edit": "编辑",
+    "add": "添加",
+    "submit": "提交",
+    "reset": "重置",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "close": "关闭",
+    "error": "错误",
+    "success": "成功",
+    "warning": "警告",
+    "info": "信息"
+  },
+  "launcher": {
+    "title": "可视化故事写作",
+    "subtitle": "通过操作视觉表示来辅助写作",
+    "description": "让AI帮助您将文字转化为生动的可视化故事，通过操作视觉元素来创作和编辑您的故事",
+    "apiKeyLabel": "API 密钥",
+    "apiKeyPlaceholder": "sk-...",
+    "apiKeyDescription": "要运行下面的示例，请粘贴硅基流动 API 密钥。您可以从<a href=\"https://cloud.siliconflow.cn/account/ak\">硅基流动控制台</a>获取。",
+    "examplesTitle": "快速体验可视化故事写作示例",
+    "customTitle": "自定义创作",
+    "customDescription": "输入您自己的故事文本，让AI为您创建可视化表示",
+    "customPlaceholder": "在这里输入您的故事...\n\n例如：小明走在公园里，看到了一只小狗。小狗跑向了湖边，小明跟着它一起到了湖边。他们在湖边玩耍，度过了愉快的下午。",
+    "startCustom": "开始AI可视化创作",
+    "clearText": "清空",
+    "examples": {
+      "alice": "爱丽丝梦游仙境",
+      "sled": "雪橇冒险",
+      "waves": "分离的浪花",
+      "blank": "空白页面"
+    },
+    "study1Title": "运行研究 1",
+    "study2Title": "运行研究 2",
+    "participantId": "参与者 ID",
+    "start": "开始",
+    "startReading": "开始阅读研究",
+    "startWriting": "开始写作研究",
+    "features": {
+      "title": "AI可视化写作能为您做什么？",
+      "characters": "智能角色提取",
+      "charactersDesc": "AI自动识别故事中的角色，为每个角色分配表情符号和属性",
+      "locations": "场景位置分析",
+      "locationsDesc": "智能提取故事中的地点和场景，构建空间关系图",
+      "timeline": "动作时间线",
+      "timelineDesc": "将故事情节转化为可视化时间线，支持拖拽重新排序",
+      "magic": "最神奇的是：您可以通过拖拽角色、连接关系、重排时间线等可视化操作，AI会根据您的操作自动重写故事文本！"
+    }
+  },
+  "interface": {
+    "textEditor": "文本编辑器",
+    "timeline": "时间线",
+    "characters": "角色",
+    "locations": "位置",
+    "actions": "动作",
+    "suggestions": "建议",
+    "history": "历史记录",
+    "settings": "设置",
+    "help": "帮助"
+  },
+  "textEditor": {
+    "placeholder": "开始在这里输入您的故事...",
+    "wordCount": "字数",
+    "characterCount": "字符数",
+    "autoSave": "自动保存",
+    "undo": "撤销",
+    "redo": "重做",
+    "selectAll": "全选",
+    "copy": "复制",
+    "paste": "粘贴",
+    "cut": "剪切"
+  },
+  "timeline": {
+    "title": "事件时间线",
+    "noEvents": "暂无事件",
+    "addEvent": "添加事件",
+    "editEvent": "编辑事件",
+    "deleteEvent": "删除事件",
+    "moveEvent": "移动事件",
+    "eventDetails": "事件详情"
+  },
+  "characters": {
+    "title": "角色管理",
+    "noCharacters": "暂无角色",
+    "addCharacter": "添加角色",
+    "editCharacter": "编辑角色",
+    "deleteCharacter": "删除角色",
+    "characterName": "角色名称",
+    "characterDescription": "角色描述",
+    "characterProperties": "角色属性"
+  },
+  "locations": {
+    "title": "位置管理",
+    "noLocations": "暂无位置",
+    "addLocation": "添加位置",
+    "editLocation": "编辑位置",
+    "deleteLocation": "删除位置",
+    "locationName": "位置名称",
+    "locationDescription": "位置描述"
+  },
+  "chat": {
+    "title": "AI 助手",
+    "placeholder": "与硅基流动 AI 对话",
+    "send": "发送",
+    "clear": "清空对话",
+    "thinking": "思考中...",
+    "error": "对话出错，请重试"
+  },
+  "suggestions": {
+    "title": "编辑建议",
+    "noSuggestions": "暂无建议",
+    "accept": "接受",
+    "reject": "拒绝",
+    "acceptAll": "接受全部",
+    "rejectAll": "拒绝全部",
+    "generating": "生成中...",
+    "types": {
+      "addAction": "添加动作",
+      "moveEntity": "移动角色",
+      "changeProperty": "修改属性",
+      "reorderAction": "重排序动作",
+      "removeAction": "删除动作",
+      "removeEntity": "删除角色"
+    }
+  },
+  "study": {
+    "title": "研究模式",
+    "welcome": "欢迎参与研究",
+    "instructions": "说明",
+    "tutorial": "教程",
+    "practice": "练习",
+    "task": "任务",
+    "questionnaire": "问卷",
+    "complete": "完成",
+    "next": "下一个",
+    "skip": "跳过",
+    "replay": "重播",
+    "readingTask": "阅读任务",
+    "writingTask": "写作任务"
+  },
+  "errors": {
+    "networkError": "网络连接错误",
+    "apiError": "API 调用失败",
+    "invalidApiKey": "API 密钥无效",
+    "fileError": "文件操作错误",
+    "parseError": "解析错误",
+    "unknownError": "未知错误",
+    "tryAgain": "请重试"
+  },
+  "tooltips": {
+    "dragToReorder": "拖拽以重新排序",
+    "clickToEdit": "点击编辑",
+    "doubleClickToRename": "双击重命名",
+    "rightClickForMenu": "右键查看菜单",
+    "hoverForPreview": "悬停预览",
+    "connectCharacters": "连接角色以创建互动",
+    "moveCharacter": "移动角色到新位置",
+    "reorderEvents": "重新排序事件以改变时间线"
+  },
+  "prompts": {
+    "extractingEntities": "正在提取角色信息...",
+    "extractingLocations": "正在提取位置信息...",
+    "extractingActions": "正在提取动作信息...",
+    "generatingText": "正在生成文本...",
+    "analyzingText": "正在分析文本...",
+    "refreshingVisuals": "正在刷新可视化..."
+  },
+  "menu": {
+    "file": "文件",
+    "edit": "编辑",
+    "view": "视图",
+    "tools": "工具",
+    "help": "帮助",
+    "new": "新建",
+    "open": "打开",
+    "save": "保存",
+    "saveAs": "另存为",
+    "export": "导出",
+    "import": "导入",
+    "preferences": "偏好设置",
+    "about": "关于"
+  },
+  "statusBar": {
+    "ready": "就绪",
+    "processing": "处理中",
+    "saving": "保存中",
+    "saved": "已保存",
+    "error": "错误",
+    "connected": "已连接",
+    "disconnected": "未连接"
+  }
+}

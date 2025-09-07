@@ -1,0 +1,182 @@
+{
+  "common": {
+    "title": "Visual Story Writing",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "submit": "Submit",
+    "reset": "Reset",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info"
+  },
+  "launcher": {
+    "title": "Visual Story-Writing",
+    "subtitle": "Writing by Manipulating Visual Representations",
+    "apiKeyLabel": "API Key",
+    "apiKeyPlaceholder": "Enter your SiliconFlow API key...",
+    "apiKeyDescription": "To run the examples below, please paste a SiliconFlow API key. You can obtain one from <a href=\"https://cloud.siliconflow.cn/account/ak\">SiliconFlow Console</a>.",
+    "examplesTitle": "Shortcuts to try out Visual Story-Writing on examples",
+    "examples": {
+      "alice": "Alice in Wonderland",
+      "sled": "Sled Adventure",
+      "waves": "Waves Apart",
+      "blank": "Blank Page"
+    },
+    "study1Title": "Run study 1",
+    "study2Title": "Run study 2",
+    "participantId": "Participant ID",
+    "start": "Start"
+  },
+  "interface": {
+    "textEditor": "Text Editor",
+    "timeline": "Timeline",
+    "characters": "Characters",
+    "locations": "Locations",
+    "actions": "Actions",
+    "suggestions": "Suggestions",
+    "history": "History",
+    "settings": "Settings",
+    "help": "Help"
+  },
+  "textEditor": {
+    "placeholder": "Start typing your story here...",
+    "wordCount": "Word Count",
+    "characterCount": "Character Count",
+    "autoSave": "Auto Save",
+    "undo": "Undo",
+    "redo": "Redo",
+    "selectAll": "Select All",
+    "copy": "Copy",
+    "paste": "Paste",
+    "cut": "Cut"
+  },
+  "timeline": {
+    "title": "Event Timeline",
+    "noEvents": "No events",
+    "addEvent": "Add Event",
+    "editEvent": "Edit Event",
+    "deleteEvent": "Delete Event",
+    "moveEvent": "Move Event",
+    "eventDetails": "Event Details"
+  },
+  "characters": {
+    "title": "Character Management",
+    "noCharacters": "No characters",
+    "addCharacter": "Add Character",
+    "editCharacter": "Edit Character",
+    "deleteCharacter": "Delete Character",
+    "characterName": "Character Name",
+    "characterDescription": "Character Description",
+    "characterProperties": "Character Properties"
+  },
+  "locations": {
+    "title": "Location Management",
+    "noLocations": "No locations",
+    "addLocation": "Add Location",
+    "editLocation": "Edit Location",
+    "deleteLocation": "Delete Location",
+    "locationName": "Location Name",
+    "locationDescription": "Location Description"
+  },
+  "chat": {
+    "title": "AI Assistant",
+    "placeholder": "Message SiliconFlow AI",
+    "send": "Send",
+    "clear": "Clear Chat",
+    "thinking": "Thinking...",
+    "error": "Chat error, please try again"
+  },
+  "suggestions": {
+    "title": "Edit Suggestions",
+    "noSuggestions": "No suggestions",
+    "accept": "Accept",
+    "reject": "Reject",
+    "acceptAll": "Accept All",
+    "rejectAll": "Reject All",
+    "generating": "Generating...",
+    "types": {
+      "addAction": "Add Action",
+      "moveEntity": "Move Entity",
+      "changeProperty": "Change Property",
+      "reorderAction": "Reorder Action",
+      "removeAction": "Remove Action",
+      "removeEntity": "Remove Entity"
+    }
+  },
+  "study": {
+    "title": "Study Mode",
+    "welcome": "Welcome to the Study",
+    "instructions": "Instructions",
+    "tutorial": "Tutorial",
+    "practice": "Practice",
+    "task": "Task",
+    "questionnaire": "Questionnaire",
+    "complete": "Complete",
+    "next": "Next",
+    "skip": "Skip",
+    "replay": "Replay",
+    "readingTask": "Reading Task",
+    "writingTask": "Writing Task"
+  },
+  "errors": {
+    "networkError": "Network connection error",
+    "apiError": "API call failed",
+    "invalidApiKey": "Invalid API key",
+    "fileError": "File operation error",
+    "parseError": "Parse error",
+    "unknownError": "Unknown error",
+    "tryAgain": "Please try again"
+  },
+  "tooltips": {
+    "dragToReorder": "Drag to reorder",
+    "clickToEdit": "Click to edit",
+    "doubleClickToRename": "Double click to rename",
+    "rightClickForMenu": "Right click for menu",
+    "hoverForPreview": "Hover for preview",
+    "connectCharacters": "Connect characters to create interaction",
+    "moveCharacter": "Move character to new position",
+    "reorderEvents": "Reorder events to change timeline"
+  },
+  "prompts": {
+    "extractingEntities": "Extracting entities...",
+    "extractingLocations": "Extracting locations...",
+    "extractingActions": "Extracting actions...",
+    "generatingText": "Generating text...",
+    "analyzingText": "Analyzing text...",
+    "refreshingVisuals": "Refreshing visuals..."
+  },
+  "menu": {
+    "file": "File",
+    "edit": "Edit",
+    "view": "View",
+    "tools": "Tools",
+    "help": "Help",
+    "new": "New",
+    "open": "Open",
+    "save": "Save",
+    "saveAs": "Save As",
+    "export": "Export",
+    "import": "Import",
+    "preferences": "Preferences",
+    "about": "About"
+  },
+  "statusBar": {
+    "ready": "Ready",
+    "processing": "Processing",
+    "saving": "Saving",
+    "saved": "Saved",
+    "error": "Error",
+    "connected": "Connected",
+    "disconnected": "Disconnected"
+  }
+}
